@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  padding: 0;
+    background-color: #f0eefc;
+}
+
+nav a {
+  margin-right: 10px;
+  text-decoration: none;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 24px;
+  font-weight: bold;
+  color: rgb(130, 72, 223);
+}
+
+nav a.active {
+  font-weight: 700;
+  font-family: 'Courier New', Courier, monospace;
+  color: #6b123f;
+  text-decoration: underline;
+}
+
+footer {
+  text-align: center;
+  margin-top: 20px;
+  color: #555;
+}
+hr {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
